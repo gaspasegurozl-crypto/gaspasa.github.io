@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+.hero {
+  background: linear-gradient(135deg, #ff6a00, #ff0000);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3em;
+}
+
+.btn {
+  background: #000;
+  color: #fff;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 30px;
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.sobre, .metodos, .cta {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #1c1c1c;
+  margin: 15px;
+  padding: 30px;
+  width: 200px;
+  border-radius: 15px;
+}
+
+.cta {
+  background: #111;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #000;
+}
+.destaque {
+  background: linear-gradient(135deg, #ff6a00, #ff0000);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.destaque h1 {
+  font-size: 2.5em;
+}
+
+.destaque p {
+  max-width: 600px;
+  margin: 15px auto 30px;
+  font-size: 1.1em;
+}
+
+.destaque .btn {
+  font-size: 1.2em;
+  padding: 18px 40px;
+}
